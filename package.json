@@ -1,0 +1,36 @@
+{
+  "name": "gobinathstudio",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "lint": "biome lint main.tsx Contact.tsx Knot.tsx content.ts",
+    "preview": "vite preview"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@biomejs/biome": "^2.6.12",
+    "@fontsource-variable/plus-jakarta-sans": "^6.0.0",
+    "@react-three/drei": "^10.7.9",
+    "@react-three/fiber": "^9.8.2",
+    "@tailwindcss/vite": "^4.3.5",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.180.0",
+    "framer-motion": "^15.0.3",
+    "lucide-react": "^0.468.0",
+    "playwright": "^1.66.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "tailwindcss": "^4.3.5",
+    "three": "^0.180.0",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  }
+}
