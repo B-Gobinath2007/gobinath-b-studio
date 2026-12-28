@@ -1,6 +1,14 @@
 # Gobinath B portfolio
 
-In PowerShell, run `Set-Location B:\GobinathStudio`. With Node 24, run `npm ci` on a fresh checkout, then `npm run dev`. Open the printed local URL.
+[Visit the portfolio ↗](https://gobinath-b-studio.vercel.app/) · [Résumé](https://gobinath-b-studio.vercel.app/resume.pdf)
+
+A React and TypeScript portfolio for exploring my simulations, ML prototypes and web apps. Try the project filters, switch themes, or open the contact form to prepare an email draft.
+
+[![Portfolio landing page](preview.png)](https://gobinath-b-studio.vercel.app/)
+
+## Local development
+
+From the repository root, open a terminal. With Node 24, run `npm ci` on a fresh checkout, then `npm run dev`. Open the printed local URL.
 
 - content.ts holds identity, links, education, gallery, packages and availability. Confirm each project's scope and add personal contributions and demos where available.
 - main.tsx renders the page and gallery. Contact.tsx prepares an email draft. Knot.tsx holds the lazy WebGL scene. style.css includes responsive themes.
